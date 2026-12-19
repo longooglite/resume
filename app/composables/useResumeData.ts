@@ -1,6 +1,12 @@
 import { computed, readonly, ref } from 'vue'
 import data from '../../details.json'
-import type { ResumeDetails, WorkExperience, RatedSkill } from '@/types'
+import type {
+  ResumeDetails,
+  WorkExperience,
+  RatedSkill,
+  ContentBlock,
+  ContentSectionKey,
+} from '@/types'
 
 /**
  * useResumeData
@@ -76,6 +82,24 @@ export const useResumeData = () => {
       (s) => s.name.toLowerCase() === name.toLowerCase(),
     )?.level
 
+  // Content sections: return only blocks that fit the ContentBlock shape
+  // (a subtitle plus exactly one of `copy` or `items`), so malformed data is skipped.
+  const isContentBlock = (value: unknown): value is ContentBlock => {
+    if (!value || typeof value !== 'object') return false
+    const block = value as Record<string, unknown>
+    if (typeof block.subtitle !== 'string') return false
+    const hasCopy = typeof block.copy === 'string'
+    const hasItems =
+      Array.isArray(block.items) &&
+      block.items.every((item) => typeof item === 'string')
+    return hasCopy !== hasItems
+  }
+
+  const getContentSection = (key: ContentSectionKey): ContentBlock[] => {
+    const section: unknown = resume.value[key]
+    return Array.isArray(section) ? section.filter(isContentBlock) : []
+  }
+
   const companies = computed(() =>
     Array.from(new Set(experiences.value.map((e) => e.company))),
   )
@@ -100,5 +124,6 @@ export const useResumeData = () => {
     getExperienceByCompany,
     getSkillsByMinLevel,
     getSkillLevel,
+    getContentSection,
   }
 }

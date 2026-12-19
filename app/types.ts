@@ -107,10 +107,18 @@ export interface InDemandSkill {
   supported_by?: string[]
 }
 
+// Generic content sections (e.g. `accessibility`): an ordered list of blocks,
+// each with a subtitle and EITHER a paragraph of `copy` OR a list of `items`.
+// Plain strings only; presentation lives in the ContentSection component.
+export type ContentBlock =
+  | { subtitle: string; copy: string; items?: never }
+  | { subtitle: string; items: string[]; copy?: never }
+
 export interface ResumeDetails {
   preferences: Preferences
   basics: Basics
   professional_summary: string
+  accessibility?: ContentBlock[]
   work_experience: WorkExperience[]
   timeline_gaps?: TimelineGap[]
   education: EducationEntry[]
@@ -137,3 +145,11 @@ export interface TimelineSegment {
 }
 
 export type Theme = 'light' | 'dark'
+// Keys of ResumeDetails whose value is a ContentBlock[] (usable by ContentSection)
+export type ContentSectionKey = {
+  [K in keyof ResumeDetails]-?: NonNullable<
+    ResumeDetails[K]
+  > extends ContentBlock[]
+    ? K
+    : never
+}[keyof ResumeDetails]
