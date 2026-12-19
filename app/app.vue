@@ -12,7 +12,7 @@ const jsonLd = {
     url: 'https://klonguski.com',
     sameAs: [
       'https://www.linkedin.com/in/kirk-longuski-7341a924/',
-      'https://github.com/your-github-username',
+      'https://github.com/longooglite',
     ],
     knowsAbout: [
       { '@type': 'Thing', name: 'TypeScript' },
