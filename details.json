@@ -24,6 +24,48 @@
     }
   },
   "professional_summary": "Front-end engineer with 11 years building and modernizing production web apps in TypeScript, React, Next.js and Vue for national retail checkout (Costco), healthcare and higher-education SaaS. Accessibility specialist: drove products to zero critical WCAG 2.1 AA violations, authored VPATs and remediation roadmaps for university RFPs, and passed an institutional disability-office retest. Builds design systems and Storybook component libraries and root-causes Sev-1 production defects quickly. AI-native developer who builds his own Claude Code tooling and workflows, using AI to move faster without giving up engineering judgment.",
+  "accessibility": [
+    {
+      "subtitle": "Accessibility",
+      "copy": "I treat accessibility as an engineering discipline, not a final checklist. My work covers the full cycle: auditing, remediation, verification, and the conformance documents institutions need before they buy. My first VPAT work was at Mountain Pass Solutions in 2016, and I came back to the same product ten years later to lead its accessibility program."
+    },
+    {
+      "subtitle": "Highlights",
+      "items": [
+        "Passed an institutional retest: remediated the University of Michigan School of Music, Theatre & Dance's faculty-reappointment module, which passed the university's Disability Equity Office retest with every issue resolved, ahead of the client's review deadline.",
+        "Zero critical violations in one sprint: audited and resolved 88 pre-existing violations across 8 WCAG rule categories, bringing a production SaaS platform to zero critical and zero serious issues.",
+        "VPATs that support RFPs: authored VPATs and accessibility remediation roadmaps for university RFPs, including UM-Dearborn, with each conformance statement drawn from a structured verification-evidence pipeline rather than self-assessment.",
+        "Resolved conflicting audits: reconciled two conflicting third-party audits against an in-progress remediation, found the root cause (a role-based template branch one audit never tested), and separated real defects from design change requests.",
+        "First automated coverage for an untested path: took a candidate-facing form view to zero WCAG 2.1 AA violations, with the first axe coverage it had ever had.",
+        "Accessible components that spread: designed and shipped an accessible file-upload component for a long-lived jQuery workflow engine in one day; client leadership approved it, and it rolled out firm-wide beyond the originating client.",
+        "Accessibility in a national checkout: at Costco, built features through a Storybook and Chromatic UX and accessibility review pipeline, built a reusable accessibility-review harness with interaction tests, and reworked accessible names to DOM-referencing aria-labelledby patterns.",
+        "Planned for real deadlines: scoped a remediation program to fit a fixed, moved-up test window by splitting the work by user role instead of severity; the client lead called the phased, buffered plan unique on the team and expanded my role."
+      ]
+    },
+    {
+      "subtitle": "How I work",
+      "items": [
+        "Evidence over assertion: every fix is verified manually and with automated tests, and documented per WCAG criterion so it feeds straight into the next VPAT.",
+        "Keyboard and screen-reader first: focus management, keyboard traps, accessible names and motion are tested by hand, not left to linters.",
+        "Scoped for delivery: remediation is sequenced around real deadlines and real users, with explicit buffers.",
+        "Communication built in: roadmaps, client-facing guidelines and testable staging environments, so stakeholders can see the progress themselves."
+      ]
+    },
+    {
+      "subtitle": "Tools",
+      "items": [
+        "WCAG 2.1 AA",
+        "ARIA",
+        "axe-core",
+        "Storybook",
+        "Chromatic",
+        "Vitest",
+        "React Testing Library",
+        "Screen-reader and keyboard testing",
+        "VPAT / ACR"
+      ]
+    }
+  ],
   "work_experience": [
     {
       "title": "Senior Consultant",
@@ -132,11 +174,7 @@
       "end_date": "2026-01",
       "team": {
         "size": "5-10",
-        "cross_functional_partners": [
-          "Design",
-          "Product",
-          "Data & Analytics"
-        ]
+        "cross_functional_partners": ["Design", "Product", "Data & Analytics"]
       },
       "responsibilities": [
         "Develop new features for customer-facing mobile apps and websites",
@@ -188,13 +226,8 @@
       "ci_cd": "Azure DevOps pipelines/boards/repos + ArgoCD GitOps to AWS EKS",
       "architecture": {
         "repos": "Custom solutions for both mono and distributed repositories",
-        "patterns": [
-          "Monorepo",
-          "Microservice-aligned UIs"
-        ],
-        "rendering": [
-          "SSR/SSG (Next.js)"
-        ]
+        "patterns": ["Monorepo", "Microservice-aligned UIs"],
+        "rendering": ["SSR/SSG (Next.js)"]
       },
       "leadership": [
         "Interviewed candidates and reviewed resumes",
@@ -220,11 +253,7 @@
       "end_date": "2022-11",
       "team": {
         "size": "2 (Front-end)",
-        "cross_functional_partners": [
-          "Design",
-          "Backend",
-          "Product"
-        ]
+        "cross_functional_partners": ["Design", "Backend", "Product"]
       },
       "responsibilities": [
         "Build new features and maintain functionality for sharperimage.com",
@@ -258,12 +287,8 @@
         "Optimizely"
       ],
       "architecture": {
-        "rendering": [
-          "Next.js SSR"
-        ],
-        "internal_tools": [
-          "Vue"
-        ]
+        "rendering": ["Next.js SSR"],
+        "internal_tools": ["Vue"]
       },
       "ci_cd": "GitHub Actions",
       "cdn_and_edge": {
@@ -289,9 +314,7 @@
       "end_date": "2022-01",
       "team": {
         "size": "10-20",
-        "cross_functional_partners": [
-          "Backend Engineering"
-        ]
+        "cross_functional_partners": ["Backend Engineering"]
       },
       "responsibilities": [
         "Build new features and fix bugs across a large front-end codebase",
@@ -352,13 +375,7 @@
       "responsibilities": [
         "Full stack engineer for a mobile-first real estate mapping site"
       ],
-      "tech_stack": [
-        "PHP",
-        "JavaScript",
-        "CSS",
-        "HTML",
-        "jQuery"
-      ]
+      "tech_stack": ["PHP", "JavaScript", "CSS", "HTML", "jQuery"]
     }
   ],
   "timeline_gaps": [
@@ -771,40 +788,27 @@
   "in_demand_skills_2025": [
     {
       "name": "TypeScript",
-      "supported_by": [
-        "TypeScript"
-      ]
+      "supported_by": ["TypeScript"]
     },
     {
       "name": "React",
-      "supported_by": [
-        "React"
-      ]
+      "supported_by": ["React"]
     },
     {
       "name": "Vue",
-      "supported_by": [
-        "Vue"
-      ]
+      "supported_by": ["Vue"]
     },
     {
       "name": "Next.js (SSR)",
-      "supported_by": [
-        "Next.js (SSR)"
-      ]
+      "supported_by": ["Next.js (SSR)"]
     },
     {
       "name": "Nuxt",
-      "supported_by": [
-        "Nuxt"
-      ]
+      "supported_by": ["Nuxt"]
     },
     {
       "name": "State management",
-      "supported_by": [
-        "Redux",
-        "Vue (Pinia/Vuex not provided)"
-      ]
+      "supported_by": ["Redux", "Vue (Pinia/Vuex not provided)"]
     },
     {
       "name": "Automated testing (unit/E2E)",
@@ -818,9 +822,7 @@
     },
     {
       "name": "Web performance & Core Web Vitals",
-      "supported_by": [
-        "Performance/Core Web Vitals"
-      ]
+      "supported_by": ["Performance/Core Web Vitals"]
     },
     {
       "name": "Accessibility",
@@ -832,118 +834,71 @@
     },
     {
       "name": "Front-end security",
-      "supported_by": [
-        "Security (OWASP/HIPAA context)"
-      ]
+      "supported_by": ["Security (OWASP/HIPAA context)"]
     },
     {
       "name": "CI/CD",
-      "supported_by": [
-        "Azure DevOps",
-        "GitHub Actions",
-        "ArgoCD"
-      ]
+      "supported_by": ["Azure DevOps", "GitHub Actions", "ArgoCD"]
     },
     {
       "name": "Cloud & Edge (AWS, CDN)",
-      "supported_by": [
-        "AWS (overall)",
-        "CloudFront",
-        "Edgio (CDN/edge)"
-      ]
+      "supported_by": ["AWS (overall)", "CloudFront", "Edgio (CDN/edge)"]
     },
     {
       "name": "Design systems & Storybook",
-      "supported_by": [
-        "Storybook",
-        "Chromatic"
-      ]
+      "supported_by": ["Storybook", "Chromatic"]
     },
     {
       "name": "Monorepos & micro-frontends",
-      "supported_by": [
-        "Monorepo tooling (Nx/Turborepo/Bazel)"
-      ]
+      "supported_by": ["Monorepo tooling (Nx/Turborepo/Bazel)"]
     },
     {
       "name": "Observability & quality",
-      "supported_by": [
-        "Observability (OpenTelemetry/Sentry/Datadog)"
-      ]
+      "supported_by": ["Observability (OpenTelemetry/Sentry/Datadog)"]
     },
     {
       "name": "Experimentation & feature flags",
-      "supported_by": [
-        "LaunchDarkly",
-        "Optimizely"
-      ]
+      "supported_by": ["LaunchDarkly", "Optimizely"]
     },
     {
       "name": "Data fetching (REST/GraphQL)",
-      "supported_by": [
-        "API Gateway",
-        "AppSync"
-      ]
+      "supported_by": ["API Gateway", "AppSync"]
     },
     {
       "name": "Serverless & edge compute",
-      "supported_by": [
-        "Lambda",
-        "CloudFront",
-        "Edgio (CDN/edge)"
-      ]
+      "supported_by": ["Lambda", "CloudFront", "Edgio (CDN/edge)"]
     },
     {
       "name": "Kubernetes & GitOps",
-      "supported_by": [
-        "ArgoCD",
-        "Kubernetes (EKS)"
-      ]
+      "supported_by": ["ArgoCD", "Kubernetes (EKS)"]
     },
     {
       "name": "AI-assisted development",
-      "supported_by": [
-        "AI-assisted development (Claude Code)"
-      ]
+      "supported_by": ["AI-assisted development (Claude Code)"]
     },
     {
       "name": "PWA & mobile-first",
-      "supported_by": [
-        "React Native",
-        "PWA/Service Workers"
-      ]
+      "supported_by": ["React Native", "PWA/Service Workers"]
     },
     {
       "name": "Internationalization",
-      "supported_by": [
-        "Internationalization (i18n/l10n, RTL)"
-      ]
+      "supported_by": ["Internationalization (i18n/l10n, RTL)"]
     },
     {
       "name": "System design & architecture",
-      "supported_by": [
-        "System/Solution Architecture"
-      ]
+      "supported_by": ["System/Solution Architecture"]
     },
     {
       "name": "Leadership: hiring & mentorship",
-      "supported_by": [
-        "Hiring / interviewing",
-        "Mentorship / coaching"
-      ]
+      "supported_by": ["Hiring / interviewing", "Mentorship / coaching"]
     },
     {
       "name": "Program / project delivery",
-      "supported_by": [
-        "Program / project management"
-      ]
+      "supported_by": ["Program / project management"]
     },
     {
       "name": "Stakeholder communication & roadmapping",
-      "supported_by": [
-        "Stakeholder communication",
-        "Roadmapping / OKRs"
-      ]
+      "supported_by": ["Stakeholder communication", "Roadmapping / OKRs"]
     }
   ],
   "generated_at": "2026-12-18"
