@@ -2,7 +2,11 @@
   "preferences": {
     "expertise_scale": "1-10",
     "include_contact": true,
-    "target_roles": ["Senior Front-end", "Engineering Manager"],
+    "target_roles": [
+      "Staff Front-end",
+      "Senior Front-end",
+      "Front-end Accessibility"
+    ],
     "file_name": "details.json"
   },
   "basics": {
@@ -19,18 +23,120 @@
       "resume [PDF]": "https://host-resume-pdf.s3.us-east-1.amazonaws.com/Kirk+Longuski+-+Dec+2025.pdf"
     }
   },
-  "professional_summary": "10-year veteran Front-End Architect and Team Lead specializing in the modernization of complex enterprise systems using TypeScript, React, and Vue. Proven track record of technical excellence, including driving a 40-point Lighthouse performance uplift and scaling automated test coverage to 90% across distributed repositories. Deep expertise in bridging engineering and product goals, managing agile workflows, and implementing robust CI/CD pipelines (Azure DevOps/AWS). Experienced in hiring, mentoring, and leading cross-functional teams within HIPAA-compliant Healthcare and E-commerce environments.",
+  "professional_summary": "Front-end engineer with 11 years building and modernizing production web apps in TypeScript, React, Next.js and Vue for national retail checkout (Costco), healthcare and higher-education SaaS. Accessibility specialist: drove products to zero critical WCAG 2.1 AA violations, authored VPATs and remediation roadmaps for university RFPs, and passed an institutional disability-office retest. Builds design systems and Storybook component libraries and root-causes Sev-1 production defects quickly. AI-native developer who builds his own Claude Code tooling and workflows, using AI to move faster without giving up engineering judgment.",
   "work_experience": [
     {
       "title": "Senior Consultant",
       "company": "Improving LLC",
       "employment_type": "FTE",
       "location": "Remote (Canton, MI)",
-      "start_date": "2022-11",
+      "start_date": "2026-02",
       "end_date": "Present",
+      "client": "Costco: Universal Cart & Checkout (UCC), US and Canada",
+      "team": {
+        "size": "10-20",
+        "cross_functional_partners": [
+          "Design/UX",
+          "Product",
+          "QA",
+          "Backend",
+          "Content (CMS)"
+        ]
+      },
+      "responsibilities": [
+        "Build and maintain Costco's Universal Cart & Checkout: a Next.js/React/TypeScript SPA serving US and Canadian (English/French) members",
+        "Take features from acceptance criteria to merge through Storybook, Chromatic visual regression, and UX/accessibility review",
+        "Triage and root-cause production defects across cart, checkout, membership and localization",
+        "Review peers' PRs and partner with backend, QA and content teams across time zones"
+      ],
+      "achievements": [
+        "Shipped a Sev-1 critical cart fix end-to-end in one evening after escalation: reproduction, a minimal fix with a regression test, and a same-day deploy",
+        "Root-caused a Sev-1 Canadian checkout regression in which a required legal acknowledgement failed to block order submission; shipped the hotfix and scoped the follow-up",
+        "Owned the Ship-to-Multiple-Addresses split-item feature end-to-end, delivering a fully tested slice (164 tests) with a Storybook + Chromatic accessibility-review harness",
+        "Caught and reversed a CMS publish incident that had silently wiped ~397 production content strings",
+        "Root-caused an intermittent French-to-English locale flip on the Canadian checkout to a cookie race at a Next.js middleware rewrite, through investigation alone",
+        "Built a terminal-native Azure DevOps + GitHub CLI workflow and a Claude Code ticket-context workflow that cut story ramp-up time"
+      ],
+      "tech_stack": [
+        "TypeScript",
+        "React",
+        "Next.js",
+        "JavaScript",
+        "CSS",
+        "HTML"
+      ],
+      "tools_and_platforms": [
+        "Jest",
+        "React Testing Library",
+        "Storybook",
+        "Chromatic",
+        "Azure DevOps (Boards/Repos/Pipelines)",
+        "GitHub",
+        "Contentstack (CMS)",
+        "Claude Code"
+      ],
+      "domain_and_compliance": {
+        "industry": "E-commerce / Retail"
+      }
+    },
+    {
+      "title": "Contract Senior Software Engineer",
+      "company": "Mountain Pass Solutions",
+      "employment_type": "Contract (part-time)",
+      "location": "Remote",
+      "start_date": "2026-02",
+      "end_date": "Present",
+      "client": "SmartPath faculty-affairs SaaS; clients include University of Michigan (SMTD, School of Dentistry), UM-Dearborn, Stanford, Wayne State and Geisinger",
+      "responsibilities": [
+        "Lead accessibility (WCAG 2.1 AA) remediation, VPATs and client-facing a11y roadmaps for university customers",
+        "Modernize a long-lived jQuery workflow engine and build new React features",
+        "Take over platform responsibilities (deploys, CI/CD, infrastructure handoff) and team standups from the departing lead engineer"
+      ],
+      "achievements": [
+        "Resolved 88 pre-existing accessibility violations across 8 WCAG rule categories, reaching zero critical and zero serious within one sprint",
+        "Delivered accessibility remediation for U-M SMTD's faculty-reappointment module, which passed the institution's Disability Equity Office retest with every issue resolved",
+        "Authored VPATs and accessibility remediation roadmaps for UM-Dearborn and Stanford RFPs, built from a structured verification-evidence pipeline, ahead of deadline",
+        "Designed and shipped an accessible file-upload component in one day; client leadership approved it and it rolled out firm-wide",
+        "Designed a self-initiated source-document comparison view for the AI-driven CV import; the product owner adopted it on the spot, and Geisinger singled it out in the first customer session and signed on as a design partner",
+        "Extracted seven reusable UI primitives into a shared component library with Storybook coverage, and stood up the first Vitest + RTL harness for the modern React app",
+        "Taking over deploys, CI/CD, the infrastructure handoff and team standups from the departing lead engineer"
+      ],
+      "tech_stack": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "jQuery",
+        "HTML",
+        "CSS"
+      ],
+      "tools_and_platforms": [
+        "axe-core",
+        "Vitest",
+        "React Testing Library",
+        "Storybook",
+        "GitHub",
+        "GitHub Actions",
+        "Asana",
+        "Claude Code"
+      ],
+      "domain_and_compliance": {
+        "industry": "Higher-education / healthcare SaaS"
+      }
+    },
+    {
+      "title": "Senior Consultant",
+      "company": "Improving LLC",
+      "employment_type": "FTE",
+      "location": "Remote (Canton, MI)",
+      "start_date": "2022-11",
+      "end_date": "2026-01",
       "team": {
         "size": "5-10",
-        "cross_functional_partners": ["Design", "Product", "Data & Analytics"]
+        "cross_functional_partners": [
+          "Design",
+          "Product",
+          "Data & Analytics"
+        ]
       },
       "responsibilities": [
         "Develop new features for customer-facing mobile apps and websites",
@@ -82,8 +188,13 @@
       "ci_cd": "Azure DevOps pipelines/boards/repos + ArgoCD GitOps to AWS EKS",
       "architecture": {
         "repos": "Custom solutions for both mono and distributed repositories",
-        "patterns": ["Monorepo", "Microservice-aligned UIs"],
-        "rendering": ["SSR/SSG (Next.js)"]
+        "patterns": [
+          "Monorepo",
+          "Microservice-aligned UIs"
+        ],
+        "rendering": [
+          "SSR/SSG (Next.js)"
+        ]
       },
       "leadership": [
         "Interviewed candidates and reviewed resumes",
@@ -109,7 +220,11 @@
       "end_date": "2022-11",
       "team": {
         "size": "2 (Front-end)",
-        "cross_functional_partners": ["Design", "Backend", "Product"]
+        "cross_functional_partners": [
+          "Design",
+          "Backend",
+          "Product"
+        ]
       },
       "responsibilities": [
         "Build new features and maintain functionality for sharperimage.com",
@@ -143,8 +258,12 @@
         "Optimizely"
       ],
       "architecture": {
-        "rendering": ["Next.js SSR"],
-        "internal_tools": ["Vue"]
+        "rendering": [
+          "Next.js SSR"
+        ],
+        "internal_tools": [
+          "Vue"
+        ]
       },
       "ci_cd": "GitHub Actions",
       "cdn_and_edge": {
@@ -170,7 +289,9 @@
       "end_date": "2022-01",
       "team": {
         "size": "10-20",
-        "cross_functional_partners": ["Backend Engineering"]
+        "cross_functional_partners": [
+          "Backend Engineering"
+        ]
       },
       "responsibilities": [
         "Build new features and fix bugs across a large front-end codebase",
@@ -231,7 +352,13 @@
       "responsibilities": [
         "Full stack engineer for a mobile-first real estate mapping site"
       ],
-      "tech_stack": ["PHP", "JavaScript", "CSS", "HTML", "jQuery"]
+      "tech_stack": [
+        "PHP",
+        "JavaScript",
+        "CSS",
+        "HTML",
+        "jQuery"
+      ]
     }
   ],
   "timeline_gaps": [
@@ -254,81 +381,236 @@
       {
         "name": "JavaScript",
         "level": 10,
-        "years": 10,
-        "last_used": "2025-11"
+        "years": 11,
+        "last_used": "2026-12"
       },
-      { "name": "TypeScript", "level": 10, "years": 8, "last_used": "2025-11" },
-      { "name": "HTML", "level": 10, "years": 10, "last_used": "2025-11" },
+      {
+        "name": "TypeScript",
+        "level": 10,
+        "years": 9,
+        "last_used": "2026-12"
+      },
+      {
+        "name": "HTML",
+        "level": 10,
+        "years": 11,
+        "last_used": "2026-12"
+      },
       {
         "name": "CSS/Sass/LESS",
         "level": 10,
-        "years": 10,
-        "last_used": "2025-11"
+        "years": 11,
+        "last_used": "2026-12"
       },
-      { "name": "Node.js", "level": 8, "years": 8, "last_used": "2025-06" },
-      { "name": "PHP", "level": 5, "years": 1, "last_used": "2016" },
-      { "name": "React", "level": 10, "years": 8, "last_used": "2025-11" },
+      {
+        "name": "Node.js",
+        "level": 8,
+        "years": 8,
+        "last_used": "2025-06"
+      },
+      {
+        "name": "PHP",
+        "level": 5,
+        "years": 1,
+        "last_used": "2016"
+      },
+      {
+        "name": "React",
+        "level": 10,
+        "years": 9,
+        "last_used": "2026-12"
+      },
       {
         "name": "Next.js (SSR)",
+        "level": 8,
+        "years": 4,
+        "last_used": "2026-12"
+      },
+      {
+        "name": "Redux",
         "level": 8,
         "years": 3,
         "last_used": "2025-06"
       },
-      { "name": "Redux", "level": 8, "years": 3, "last_used": "2025-06" },
-      { "name": "Vue", "level": 8, "years": 2, "last_used": "2022-11" },
-      { "name": "Nuxt", "level": 8, "years": 2, "last_used": "2022-11" },
+      {
+        "name": "Vue",
+        "level": 8,
+        "years": 2,
+        "last_used": "2022-11"
+      },
+      {
+        "name": "Nuxt",
+        "level": 8,
+        "years": 2,
+        "last_used": "2022-11"
+      },
       {
         "name": "React Native",
         "level": 6,
         "years": 1,
         "last_used": "2025-11"
       },
-      { "name": "jQuery", "level": 10, "years": 6, "last_used": "2022-02" },
-      { "name": "D3", "level": 6, "years": 5, "last_used": "2022-02" },
-      { "name": "Highcharts", "level": 6, "years": 5, "last_used": "2022-02" },
-      { "name": "DataTables", "level": 6, "years": 5, "last_used": "2022-02" },
-      { "name": "Jest", "level": 8, "years": 3, "last_used": "2025-06" },
-      { "name": "Cypress", "level": 6, "years": 1, "last_used": "2022-11" },
-      { "name": "Nightwatch", "level": 5, "years": 1, "last_used": "2017-01" },
+      {
+        "name": "jQuery",
+        "level": 10,
+        "years": 7,
+        "last_used": "2026-12"
+      },
+      {
+        "name": "D3",
+        "level": 6,
+        "years": 5,
+        "last_used": "2022-02"
+      },
+      {
+        "name": "Highcharts",
+        "level": 6,
+        "years": 5,
+        "last_used": "2022-02"
+      },
+      {
+        "name": "DataTables",
+        "level": 6,
+        "years": 5,
+        "last_used": "2022-02"
+      },
+      {
+        "name": "Jest",
+        "level": 8,
+        "years": 4,
+        "last_used": "2026-12"
+      },
+      {
+        "name": "Cypress",
+        "level": 6,
+        "years": 1,
+        "last_used": "2022-11"
+      },
+      {
+        "name": "Nightwatch",
+        "level": 5,
+        "years": 1,
+        "last_used": "2017-01"
+      },
       {
         "name": "Emotion (CSS-in-JS)",
         "level": 8,
         "years": 2,
         "last_used": "2025-06"
       },
-      { "name": "Git", "level": 10, "years": 10, "last_used": "2025-11" },
-      { "name": "GitHub", "level": 8, "years": 8, "last_used": "2025-11" },
-      { "name": "GitHub Actions", "level": 0, "years": 0, "last_used": null },
+      {
+        "name": "Git",
+        "level": 10,
+        "years": 11,
+        "last_used": "2026-12"
+      },
+      {
+        "name": "GitHub",
+        "level": 8,
+        "years": 8,
+        "last_used": "2026-12"
+      },
+      {
+        "name": "GitHub Actions",
+        "level": 4,
+        "years": 1,
+        "last_used": "2026-12"
+      },
       {
         "name": "Azure DevOps",
         "level": 7,
-        "years": 3,
-        "last_used": "2025-06"
+        "years": 4,
+        "last_used": "2026-12"
       },
-      { "name": "ArgoCD", "level": 3, "years": "<1", "last_used": "2025-11" },
-      { "name": "Kubernetes (EKS)", "level": 0, "years": 0, "last_used": null },
-      { "name": "AWS (overall)", "level": 0, "years": 0, "last_used": null },
-      { "name": "S3", "level": 0, "years": 0, "last_used": null },
-      { "name": "CloudFront", "level": 0, "years": 0, "last_used": null },
-      { "name": "Lambda", "level": 0, "years": 0, "last_used": null },
-      { "name": "API Gateway", "level": 0, "years": 0, "last_used": null },
-      { "name": "AppSync", "level": 0, "years": 0, "last_used": null },
-      { "name": "Amplify", "level": 0, "years": 0, "last_used": null },
-      { "name": "Edgio (CDN/edge)", "level": 0, "years": 0, "last_used": null },
-      { "name": "LaunchDarkly", "level": 0, "years": 0, "last_used": null },
-      { "name": "Optimizely", "level": 0, "years": 0, "last_used": null },
-      { "name": "Storybook", "level": 0, "years": 0, "last_used": null },
       {
-        "name": "Accessibility (WCAG/ARIA)",
+        "name": "ArgoCD",
+        "level": 3,
+        "years": "<1",
+        "last_used": "2025-11"
+      },
+      {
+        "name": "Kubernetes (EKS)",
         "level": 0,
         "years": 0,
         "last_used": null
+      },
+      {
+        "name": "AWS (overall)",
+        "level": 5,
+        "years": 1,
+        "last_used": "2026-11"
+      },
+      {
+        "name": "S3",
+        "level": 5,
+        "years": 1,
+        "last_used": "2026-11"
+      },
+      {
+        "name": "CloudFront",
+        "level": 5,
+        "years": 1,
+        "last_used": "2026-11"
+      },
+      {
+        "name": "Lambda",
+        "level": 5,
+        "years": 1,
+        "last_used": "2026-11"
+      },
+      {
+        "name": "API Gateway",
+        "level": 0,
+        "years": 0,
+        "last_used": null
+      },
+      {
+        "name": "AppSync",
+        "level": 5,
+        "years": 1,
+        "last_used": "2026-11"
+      },
+      {
+        "name": "Amplify",
+        "level": 5,
+        "years": 1,
+        "last_used": "2026-11"
+      },
+      {
+        "name": "Edgio (CDN/edge)",
+        "level": 6,
+        "years": 1,
+        "last_used": "2022-11"
+      },
+      {
+        "name": "LaunchDarkly",
+        "level": 5,
+        "years": 2,
+        "last_used": "2025-11"
+      },
+      {
+        "name": "Optimizely",
+        "level": 6,
+        "years": 1,
+        "last_used": "2022-11"
+      },
+      {
+        "name": "Storybook",
+        "level": 8,
+        "years": 3,
+        "last_used": "2026-12"
+      },
+      {
+        "name": "Accessibility (WCAG/ARIA)",
+        "level": 9,
+        "years": 2,
+        "last_used": "2026-12"
       },
       {
         "name": "Performance/Core Web Vitals",
-        "level": 0,
-        "years": 0,
-        "last_used": null
+        "level": 7,
+        "years": 3,
+        "last_used": "2025-11"
       },
       {
         "name": "Security (OWASP/HIPAA context)",
@@ -362,9 +644,9 @@
       },
       {
         "name": "Internationalization (i18n/l10n, RTL)",
-        "level": 0,
-        "years": 0,
-        "last_used": null
+        "level": 6,
+        "years": 1,
+        "last_used": "2026-12"
       },
       {
         "name": "PWA/Service Workers",
@@ -380,41 +662,83 @@
       },
       {
         "name": "Feature flags/Experimentation (LD/Optimizely/Statsig)",
-        "level": 0,
-        "years": 0,
-        "last_used": null
+        "level": 6,
+        "years": 3,
+        "last_used": "2025-11"
+      },
+      {
+        "name": "Vitest",
+        "level": 6,
+        "years": 1,
+        "last_used": "2026-12"
+      },
+      {
+        "name": "React Testing Library",
+        "level": 8,
+        "years": 3,
+        "last_used": "2026-12"
+      },
+      {
+        "name": "Chromatic",
+        "level": 6,
+        "years": 1,
+        "last_used": "2026-12"
+      },
+      {
+        "name": "axe-core / automated a11y testing",
+        "level": 8,
+        "years": 1,
+        "last_used": "2026-12"
+      },
+      {
+        "name": "VPAT / accessibility conformance reporting",
+        "level": 9,
+        "years": 2,
+        "last_used": "2026-12"
+      },
+      {
+        "name": "Zod",
+        "level": 7,
+        "years": 1,
+        "last_used": "2026-11"
+      },
+      {
+        "name": "AI-assisted development (Claude Code)",
+        "level": 9,
+        "years": 2,
+        "last_used": "2026-12"
       }
     ],
     "leadership_and_management": [
       {
         "name": "Hiring / interviewing",
         "level": 8,
-        "years": 5,
+        "years": 6,
         "last_used": "2025-06"
       },
       {
         "name": "Mentorship / coaching",
         "level": 8,
         "years": 6,
-        "last_used": "2025-06"
+        "last_used": "2026-12"
       },
       {
         "name": "Program / project management",
         "level": 8,
         "years": 6,
-        "last_used": "2025-06"
+        "last_used": "2026-12"
       },
       {
         "name": "Stakeholder communication",
         "level": 8,
-        "years": 8,
-        "last_used": "2025-06"
+        "years": 9,
+        "last_used": "2026-12"
       },
       {
         "name": "Roadmapping / OKRs",
-        "level": 0,
-        "years": 0,
-        "last_used": null
+        "level": 6,
+        "years": 1,
+        "last_used": "2026-12"
       },
       {
         "name": "Vendor / budget management",
@@ -424,9 +748,9 @@
       },
       {
         "name": "Cross-functional leadership (Design/PM/BE/Data)",
-        "level": 0,
-        "years": 0,
-        "last_used": null
+        "level": 7,
+        "years": 4,
+        "last_used": "2026-12"
       },
       {
         "name": "Executive reporting",
@@ -445,86 +769,182 @@
     }
   ],
   "in_demand_skills_2025": [
-    { "name": "TypeScript", "supported_by": ["TypeScript"] },
-    { "name": "React", "supported_by": ["React"] },
-    { "name": "Vue", "supported_by": ["Vue"] },
-    { "name": "Next.js (SSR)", "supported_by": ["Next.js (SSR)"] },
-    { "name": "Nuxt", "supported_by": ["Nuxt"] },
+    {
+      "name": "TypeScript",
+      "supported_by": [
+        "TypeScript"
+      ]
+    },
+    {
+      "name": "React",
+      "supported_by": [
+        "React"
+      ]
+    },
+    {
+      "name": "Vue",
+      "supported_by": [
+        "Vue"
+      ]
+    },
+    {
+      "name": "Next.js (SSR)",
+      "supported_by": [
+        "Next.js (SSR)"
+      ]
+    },
+    {
+      "name": "Nuxt",
+      "supported_by": [
+        "Nuxt"
+      ]
+    },
     {
       "name": "State management",
-      "supported_by": ["Redux", "Vue (Pinia/Vuex not provided)"]
+      "supported_by": [
+        "Redux",
+        "Vue (Pinia/Vuex not provided)"
+      ]
     },
     {
       "name": "Automated testing (unit/E2E)",
-      "supported_by": ["Jest", "Cypress", "Nightwatch"]
+      "supported_by": [
+        "Jest",
+        "React Testing Library",
+        "Vitest",
+        "Cypress",
+        "Nightwatch"
+      ]
     },
     {
       "name": "Web performance & Core Web Vitals",
-      "supported_by": ["Performance/Core Web Vitals"]
+      "supported_by": [
+        "Performance/Core Web Vitals"
+      ]
     },
-    { "name": "Accessibility", "supported_by": ["Accessibility (WCAG/ARIA)"] },
+    {
+      "name": "Accessibility",
+      "supported_by": [
+        "Accessibility (WCAG/ARIA)",
+        "axe-core / automated a11y testing",
+        "VPAT / accessibility conformance reporting"
+      ]
+    },
     {
       "name": "Front-end security",
-      "supported_by": ["Security (OWASP/HIPAA context)"]
+      "supported_by": [
+        "Security (OWASP/HIPAA context)"
+      ]
     },
     {
       "name": "CI/CD",
-      "supported_by": ["Azure DevOps", "GitHub Actions", "ArgoCD"]
+      "supported_by": [
+        "Azure DevOps",
+        "GitHub Actions",
+        "ArgoCD"
+      ]
     },
     {
       "name": "Cloud & Edge (AWS, CDN)",
-      "supported_by": ["AWS (overall)", "CloudFront", "Edgio (CDN/edge)"]
+      "supported_by": [
+        "AWS (overall)",
+        "CloudFront",
+        "Edgio (CDN/edge)"
+      ]
     },
-    { "name": "Design systems & Storybook", "supported_by": ["Storybook"] },
+    {
+      "name": "Design systems & Storybook",
+      "supported_by": [
+        "Storybook",
+        "Chromatic"
+      ]
+    },
     {
       "name": "Monorepos & micro-frontends",
-      "supported_by": ["Monorepo tooling (Nx/Turborepo/Bazel)"]
+      "supported_by": [
+        "Monorepo tooling (Nx/Turborepo/Bazel)"
+      ]
     },
     {
       "name": "Observability & quality",
-      "supported_by": ["Observability (OpenTelemetry/Sentry/Datadog)"]
+      "supported_by": [
+        "Observability (OpenTelemetry/Sentry/Datadog)"
+      ]
     },
     {
       "name": "Experimentation & feature flags",
-      "supported_by": ["LaunchDarkly", "Optimizely"]
+      "supported_by": [
+        "LaunchDarkly",
+        "Optimizely"
+      ]
     },
     {
       "name": "Data fetching (REST/GraphQL)",
-      "supported_by": ["API Gateway", "AppSync"]
+      "supported_by": [
+        "API Gateway",
+        "AppSync"
+      ]
     },
     {
       "name": "Serverless & edge compute",
-      "supported_by": ["Lambda", "CloudFront", "Edgio (CDN/edge)"]
+      "supported_by": [
+        "Lambda",
+        "CloudFront",
+        "Edgio (CDN/edge)"
+      ]
     },
     {
       "name": "Kubernetes & GitOps",
-      "supported_by": ["ArgoCD", "Kubernetes (EKS)"]
+      "supported_by": [
+        "ArgoCD",
+        "Kubernetes (EKS)"
+      ]
     },
-    { "name": "AI-assisted development", "supported_by": [] },
+    {
+      "name": "AI-assisted development",
+      "supported_by": [
+        "AI-assisted development (Claude Code)"
+      ]
+    },
     {
       "name": "PWA & mobile-first",
-      "supported_by": ["React Native", "PWA/Service Workers"]
+      "supported_by": [
+        "React Native",
+        "PWA/Service Workers"
+      ]
     },
     {
       "name": "Internationalization",
-      "supported_by": ["Internationalization (i18n/l10n, RTL)"]
+      "supported_by": [
+        "Internationalization (i18n/l10n, RTL)"
+      ]
     },
     {
       "name": "System design & architecture",
-      "supported_by": ["System/Solution Architecture"]
+      "supported_by": [
+        "System/Solution Architecture"
+      ]
     },
     {
       "name": "Leadership: hiring & mentorship",
-      "supported_by": ["Hiring / interviewing", "Mentorship / coaching"]
+      "supported_by": [
+        "Hiring / interviewing",
+        "Mentorship / coaching"
+      ]
     },
     {
       "name": "Program / project delivery",
-      "supported_by": ["Program / project management"]
+      "supported_by": [
+        "Program / project management"
+      ]
     },
     {
       "name": "Stakeholder communication & roadmapping",
-      "supported_by": ["Stakeholder communication", "Roadmapping / OKRs"]
+      "supported_by": [
+        "Stakeholder communication",
+        "Roadmapping / OKRs"
+      ]
     }
   ],
-  "generated_at": "2025-11-26"
+  "generated_at": "2026-12-18"
 }
