@@ -1,5 +1,5 @@
 import { computed, readonly, ref } from 'vue'
-import data from '../../details.json'
+import data from '../../details-public.json'
 import type {
   ResumeDetails,
   WorkExperience,
@@ -10,7 +10,7 @@ import type {
 
 /**
  * useResumeData
- * - Wraps details.json in a typed, read-only ref
+ * - Wraps details-public.json (generated from details.json by scripts/make-public.mjs) in a typed, read-only ref
  * - Exposes common slices (experiences, skills, education)
  * - Provides a few selectors for timelines, current role, and skills
  */

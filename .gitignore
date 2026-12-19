@@ -44,3 +44,8 @@ Thumbs.db
 .nuxt/
 
 
+
+# Private source with client names; the site uses details-public.json (yarn public)
+details.json
+# Client names used to anonymize details-public.json
+scripts/public-rules.json
